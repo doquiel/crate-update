@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeWalkingwake",
+  "name": "Mega Froslass Cosplay Walking Wake Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:walkingwake"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:legendary_skin_token"
+}

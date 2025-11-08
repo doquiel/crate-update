@@ -1,0 +1,34 @@
+{
+  "commands": [
+    "mailbox give item {player} ci:megadragoniteshiny_boots",
+    "mailbox give item {player} ci:megadragoniteshiny_chestplate",
+    "mailbox give item {player} ci:megadragoniteshiny_leggings",
+    "mailbox give item {player} ci:megadragoniteshiny_back",
+    "mailbox give item {player} ci:megadragoniteshiny_helmet",
+    "mailbox give item {player} ci:megadragoniteshiny_axe",
+    "mailbox give item {player} ci:megadragoniteshiny_sword",
+    "mailbox give item {player} ci:megadragoniteshiny_shovel",
+    "mailbox give item {player} ci:megadragoniteshiny_pickaxe",
+    "mailbox give item {player} ci:megadragoniteshiny_hoe",
+    "mailbox give item {player} ci:megafloette_fountain_gold",
+    "skin give {player} \"megamasquerade/pikachuponchodragonite\""
+
+
+
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Complete Mega Masquerade Shiny Dragonite Armor Set",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Axe",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Sword",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Shovel",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Pickaxe",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Hoe",
+    "<white>* <yellow>Gold Floette Fountain",
+    "<white>* <yellow>Mega Dragonite Pikachu Poncho Skin Token"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+   "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 6th Milestone",
+  "consume": true
+}

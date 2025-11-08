@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeVictini",
+  "name": "Mega Masquerade Dragonite Poncho Victini Skin",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:victini"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:mythical_skin_token"
+}

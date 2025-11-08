@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "skiesguis open megahawluchas_chromas {player}"
+  ],
+  "item_lore": [
+    "<gray>Use this token to exchange for a <yellow>Hawlucha Chroma Token</yellow> of your choice",
+    "<yellow>[Right-click to use]</yellow>"
+  ],
+  "item_id": "ci:hawlucha_chroma_tradeitem",
+  "item_display_name": "<yellow>Hawlucha Chroma Token</yellow>",
+  "consume": false
+}

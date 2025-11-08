@@ -1,0 +1,2039 @@
+{
+  "enabled": true,
+  "gui_title": "<white>󏽐",
+  "name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<br><gray>Right Click to Open<br><gray>Left Click to Preview",
+  "broadcast_format": "<player> <gray>Has received the <item> from <gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate",
+  "personal_format": "<gray>You received the <item> from <gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate",
+  "dimension": {
+    "x": 2,
+    "y": 2
+  },
+  "item_key": {
+    "id": "minecraft:ominous_trial_key",
+    "description": "§7This key is for the <gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate",
+    "components": {
+    "minecraft:item_name": "[{\"bold\":true,\"color\":\"#00FFFF\",\"text\":\"M\"},{\"bold\":true,\"color\":\"#19E0FF\",\"text\":\"e\"},{\"bold\":true,\"color\":\"#33C2FF\",\"text\":\"g\"},{\"bold\":true,\"color\":\"#4CA3FF\",\"text\":\"a\"},{\"bold\":true,\"color\":\"#6685FF\",\"text\":\" \"},{\"bold\":true,\"color\":\"#7F66FF\",\"text\":\"M\"},{\"bold\":true,\"color\":\"#9948FF\",\"text\":\"a\"},{\"bold\":true,\"color\":\"#B229FF\",\"text\":\"s\"},{\"bold\":true,\"color\":\"#CC0BFF\",\"text\":\"q\"},{\"bold\":true,\"color\":\"#E500FF\",\"text\":\"u\"},{\"bold\":true,\"color\":\"#FF00E5\",\"text\":\"e\"},{\"bold\":true,\"color\":\"#FF0BCC\",\"text\":\"r\"},{\"bold\":true,\"color\":\"#FF29B2\",\"text\":\"a\"},{\"bold\":true,\"color\":\"#FF4899\",\"text\":\"d\"},{\"bold\":true,\"color\":\"#FF667F\",\"text\":\"e\"},{\"bold\":true,\"color\":\"#FF8566\",\"text\":\" \"},{\"bold\":true,\"color\":\"#FFA34C\",\"text\":\"C\"},{\"bold\":true,\"color\":\"#FFC233\",\"text\":\"r\"},{\"bold\":true,\"color\":\"#FFE019\",\"text\":\"a\"},{\"bold\":true,\"color\":\"#FFFF00\",\"text\":\"t\"},{\"bold\":true,\"color\":\"#FFF700\",\"text\":\"e\"}]",
+      "minecraft:custom_model_data": 31
+    }
+  },
+  "milestones_gui_title": "<white>󏽐",
+  "milestones_gui_rows": 6,
+  "milestones_back_slots": [],
+  "rewards": [
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Masquerade Dragonite Poncho Pikachu Skin",
+      "permission": "ci.milestone.megamasquerade-crate.6",
+      "weight": 1.0,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/pikachuponchodragonite\""]
+    },
+  {
+      "rarity": "COMMON",
+      "name": "<gold>Golden Mega Floette Fountain",
+      "permission": "ci.milestone.megamasquerade-crate.6",
+      "weight": 1.0,
+      "item": {
+        "id": "ci:megafloette_fountain_gold",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megafloette_fountain_gold 1"]
+    },
+{
+  "rarity": "COMMON",
+  "name": "<gold>Shiny Mega Dragonite Axe",
+  "permission": "ci.milestone.megamasquerade-crate.6",
+  "weight": 1.0,
+  "item": {
+    "id": "ci:megadragoniteshiny_axe",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": ["mailbox give item {player} ci:megadragoniteshiny_axe 1"]
+    },
+    {
+  "rarity": "COMMON", 
+  "name": "<gold>Shiny Mega Dragonite Sword",
+  "permission": "ci.milestone.megamasquerade-crate.6",
+  "weight": 1.0,
+  "item": {
+    "id": "ci:megadragoniteshiny_sword",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": ["mailbox give item {player} ci:megadragoniteshiny_sword 1"]
+    },
+    {
+  "rarity": "COMMON",
+  "name": "<gold>Shiny Mega Dragonite Shovel",
+  "permission": "ci.milestone.megamasquerade-crate.6", 
+  "weight": 1.0,
+  "item": {
+    "id": "ci:megadragoniteshiny_shovel",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": ["mailbox give item {player} ci:megadragoniteshiny_shovel 1"]
+    },
+    {
+  "rarity": "COMMON",
+  "name": "<gold>Shiny Mega Dragonite Pickaxe",
+  "permission": "ci.milestone.megamasquerade-crate.6",
+  "weight": 1.0, 
+  "item": {
+    "id": "ci:megadragoniteshiny_pickaxe",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": ["mailbox give item {player} ci:megadragoniteshiny_pickaxe 1"]
+    },
+    {
+  "rarity": "COMMON",
+  "name": "<gold>Shiny Mega Dragonite Hoe",
+  "permission": "ci.milestone.megamasquerade-crate.6",
+  "weight": 1.0,
+  "item": {
+    "id": "ci:megadragoniteshiny_hoe",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": ["mailbox give item {player} ci:megadragoniteshiny_hoe 1"]
+    },
+    {
+  "rarity": "COMMON",
+  "name": "Shiny Mega Masquerade Dragonite Helmet Cosmetic",
+  "permission": "ci.milestone.megamasquerade-crate.6",
+  "weight": 1.0,
+  "item": {
+    "id": "ci:megadragoniteshiny_helmet",
+    "count": 1
+  },
+  "description": "",
+  "broadcast": true,
+  "commands": [
+    "mailbox give item {player} ci:megadragoniteshiny_helmet 1"
+  ]
+    },
+   {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Masquerade Dragonite Back Cosmetic",
+      "permission": "ci.milestone.megamasquerade-crate.6",
+      "weight": 1.0,
+      "item": {
+        "id": "ci:megadragoniteshiny_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragoniteshiny_back 1"
+      ]
+    },
+   {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Masquerade Dragonite Armor Set",
+      "permission": "ci.milestone.megamasquerade-crate.6",
+      "weight": 1.0,
+      "item": {
+        "id": "ci:megadragoniteshiny_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragoniteshiny_leggings 1",
+        "mailbox give item {player} ci:megadragoniteshiny_chestplate 1",
+        "mailbox give item {player} ci:megadragoniteshiny_boots 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Masquerade Dragonite Poncho Victini Skin",
+      "permission": "ci.milestone.megamasquerade-crate.5",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/victini\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Shiny Mega Dragonite Animated Plushie",
+      "permission": "ci.milestone.megamasquerade-crate.5",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragoniteshiny_animated_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragoniteshiny_animated_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Shiny Mega Dragonite Animated Plushie - Pose 2",
+      "permission": "ci.milestone.megamasquerade-crate.5",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragoniteshiny_animated_pose2_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragoniteshiny_animated_pose2_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Shiny Mega Dragonite Animated Plushie - Pose 3",
+      "permission": "ci.milestone.megamasquerade-crate.5",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragoniteshiny_animated_pose3_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragoniteshiny_animated_pose3_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Shiny Mega Dragonite Funko",
+      "permission": "ci.milestone.megamasquerade-crate.5",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:dragonite_megashiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:dragonite_megashiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Floette Fountain",
+      "permission": "ci.milestone.megamasquerade-crate.4",
+      "weight": 3.0,
+      "item": {
+        "id": "ci:megafloette_fountain",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megafloette_fountain 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Masquerade Dragonite Painting",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 3.0,
+      "item": {
+        "id": "ci:megadragonite_milestone_poster",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_milestone_poster 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Animated Mega Dragonite Plushie - Pose 3",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 3.0,
+      "item": {
+        "id": "ci:megadragonite_animated_pose3_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_animated_pose3_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Animated Mega Dragonite Plushie - Pose 2",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 3.0,
+      "item": {
+        "id": "ci:megadragonite_animated_pose2_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_animated_pose2_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Animated Mega Dragonite Plushie",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 3.0,
+      "item": {
+        "id": "ci:megadragonite_animated_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_animated_plushie 1"]
+    },
+   {
+      "rarity": "COMMON",
+      "name": "Mega Masquerade Dragonite Helmet Cosmetic",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragonite_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragonite_helmet 1"
+      ]
+    },
+   {
+      "rarity": "COMMON",
+      "name": "Mega Masquerade Dragonite Back Cosmetic",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragonite_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragonite_back 1"
+      ]
+    },
+   {
+      "rarity": "COMMON",
+      "name": "Mega Masquerade Dragonite Armor Set",
+      "permission": "ci.milestone.megamasquerade-crate.3",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:megadragonite_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragonite_leggings 1",
+        "mailbox give item {player} ci:megadragonite_chestplate 1",
+        "mailbox give item {player} ci:megadragonite_boots 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Skin Token",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 2.0,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/dragonite\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Axe",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:megadragonite_axe",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_axe 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Hoe",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:megadragonite_hoe",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_hoe 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Pickaxe",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:megadragonite_pickaxe",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_pickaxe 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Shovel",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:megadragonite_shovel",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_shovel 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Sword",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:megadragonite_sword",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_sword 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Dragonite Funko",
+      "permission": "ci.milestone.megamasquerade-crate.2",
+      "weight": 4.0,
+      "item": {
+        "id": "ci:dragonite_mega_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:dragonite_mega_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Hawlucha Mega Masquerade Plushie",
+      "weight": 8,
+      "item": {
+        "id": "ci:hawlucha_megamasqueradeshiny_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:hawlucha_megamasqueradeshiny_plushie 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Monochrome Hawlucha Mega Masquerade Plushie",
+      "weight": 6,
+      "item": {
+        "id": "ci:hawlucha_megamasquerademonochrome_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:hawlucha_megamasquerademonochrome_plushie 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Shiny Mega Delphox Broom Vehicle",
+      "weight": 4,
+      "item": {
+        "id": "ci:delphoxshiny_broom_vehicle_icon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give commanditem {player} vehicles/delphoxshiny_broom_vehicle"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Shuriken Vehicle",
+      "weight": 5,
+      "item": {
+        "id": "ci:megagreninja_vehicle_icon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give commanditem {player} vehicles/greninjawatershuriken_vehicle"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Delphox Broom Vehicle",
+      "weight": 5,
+      "item": {
+        "id": "ci:delphox_broom_vehicle_icon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give commanditem {player} vehicles/delphox_broom_vehicle"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Hawlucha vs Machamp Diorama",
+      "weight": 6,
+      "item": {
+        "id": "ci:hawluchavsmachampshiny_diorama",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:hawluchavsmachampshiny_diorama 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Hawlucha Funko",
+      "weight": 8,
+      "item": {
+        "id": "ci:hawlucha_megashiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:hawlucha_megashiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Vitreebel Beanbag Chair",
+      "weight": 6,
+      "item": {
+        "id": "ci:mega_vitreebelshiny_beanbag_chair",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:mega_vitreebelshiny_beanbag_chair 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Cosplay Back",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawlucha_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megahawlucha_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Cosplay Helmet",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawlucha_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megahawlucha_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Cosplay Living Weapon",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawlucha_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megahawlucha_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Chroma Token",
+      "weight": 2,
+      "item": {
+        "id": "ci:hawlucha_chroma_tradeitem",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give commanditem {player} vouchers/megahawluchas_chromas"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Monochrome Cosplay Back",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawluchagrayscale_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megahawluchagrayscale_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Monochrome Cosplay Helmet",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawluchagrayscale_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megahawluchagrayscale_helmet 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Monochrome Cosplay Living Weapon",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawluchagrayscale_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megahawluchagrayscale_weapon 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Cosplay Armor Set",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawlucha_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megahawlucha_leggings 1",
+        "mailbox give item {player} ci:megahawlucha_chestplate 1",
+        "mailbox give item {player} ci:megahawlucha_boots 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Monochrome Cosplay Armor Set",
+      "weight": 2,
+      "item": {
+        "id": "ci:megahawluchagrayscale_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megahawluchagrayscale_boots 1",
+        "mailbox give item {player} ci:megahawluchagrayscale_chestplate 1",
+        "mailbox give item {player} ci:megahawluchagrayscale_leggings 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Victreebel Back Shiny Back",
+      "weight": 4,
+      "item": {
+        "id": "ci:megavictreebel_back_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megavictreebel_back_shiny 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Drampa Plushie",
+      "weight": 14,
+      "item": {
+        "id": "ci:megadrampashiny_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadrampashiny_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Delphox Plushie",
+      "weight": 14,
+      "item": {
+        "id": "ci:megadelphoxshiny_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphoxshiny_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Masquerade Plushie",
+      "weight": 14,
+      "item": {
+        "id": "ci:hawlucha_megamasquerade_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:hawlucha_megamasquerade_plushie 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Animated Plushie",
+      "weight": 14,
+      "item": {
+        "id": "ci:megagreninjashiny_animated_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megagreninjashiny_animated_plushie 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Funko",
+      "weight": 18,
+      "item": {
+        "id": "ci:hawlucha_mega_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:hawlucha_mega_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Funko",
+      "weight": 18,
+      "item": {
+        "id": "ci:greninja_megashiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:greninja_megashiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Hawlucha vs Machamp Diorama",
+      "weight": 12,
+      "item": {
+        "id": "ci:hawluchavsmachamp_diorama",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:hawluchavsmachamp_diorama 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Vitreebel Beanbag Chair",
+      "weight": 12,
+      "item": {
+        "id": "ci:mega_vitreebel_beanbag_chair",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:mega_vitreebel_beanbag_chair 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Malamar Lamp",
+      "weight": 14,
+      "item": {
+        "id": "ci:mega_malamar_lamp",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:mega_malamar_lamp 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Drampa vs Charizard Painting",
+      "weight": 8,
+      "item": {
+        "id": "ci:megadrampavscharizard_painting",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadrampavscharizard_painting 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Back",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninjashiny_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Helmet",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninjashiny_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Bow",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_bow",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninjashiny_bow 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Shield",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_shield",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninjashiny_shield 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Living Weapon",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninjashiny_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Chesnaught Cosplay Back",
+      "weight": 5,
+      "item": {
+        "id": "ci:megachesnaught_back_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megachesnaught_back_shiny 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Chesnaught Cosplay Helmet",
+      "weight": 5,
+      "item": {
+        "id": "ci:megachesnaughtshiny_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megachesnaughtshiny_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Chesnaught Cosplay Living Weapon",
+      "weight": 5,
+      "item": {
+        "id": "ci:mega_chesnaught_weapon_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:mega_chesnaught_weapon_shiny 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Delphox Cosplay Back",
+      "weight": 4,
+      "item": {
+        "id": "ci:megadelphoxshiny_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphoxshiny_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Delphox Cosplay Helmet",
+      "weight": 4,
+      "item": {
+        "id": "ci:megadelphoxshiny_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphoxshiny_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Delphox Cosplay Weapon",
+      "weight": 4,
+      "item": {
+        "id": "ci:megadelphoxshiny_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphoxshiny_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Greninja Cosplay Armor Set",
+      "weight": 3,
+      "item": {
+        "id": "ci:megagreninjashiny_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megagreninjashiny_leggings 1",
+        "mailbox give item {player} ci:megagreninjashiny_chestplate 1",
+        "mailbox give item {player} ci:megagreninjashiny_boots 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Chestnaught Cosplay Armor Set",
+      "weight": 5,
+      "item": {
+        "id": "ci:megachesnaughtshiny_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megachesnaughtshiny_boots 1",
+        "mailbox give item {player} ci:megachesnaughtshiny_chestplate 1",
+        "mailbox give item {player} ci:megachesnaughtshiny_leggings 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Delphox Cosplay Armor Set",
+      "weight": 4,
+      "item": {
+        "id": "ci:megadelphoxshiny_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadelphoxshiny_boots 1",
+        "mailbox give item {player} ci:megadelphoxshiny_chestplate 1",
+        "mailbox give item {player} ci:megadelphoxshiny_leggings 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Drampa Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:megadrampa_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadrampa_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Delphox Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:megadelphox_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphox_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Raichu Y Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:mega_raichu_y_plushie_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:mega_raichu_y_plushie_shiny 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Raichu X Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:mega_raichu_x_plushie_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:mega_raichu_x_plushie_shiny 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Malamar Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:megamalamarshiny_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megamalamarshiny_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Animated Plushie",
+      "weight": 60,
+      "item": {
+        "id": "ci:megagreninja_animated_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megagreninja_animated_plushie 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Malamar Funko",
+      "weight": 60,
+      "item": {
+        "id": "ci:malamar_megashiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:malamar_megashiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Funko",
+      "weight": 60,
+      "item": {
+        "id": "ci:greninja_mega_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:greninja_mega_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Golden Mega Drampa Magma Fountain",
+      "weight": 60,
+      "item": {
+        "id": "ci:megadrampa_fountain_gold",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadrampa_fountain_gold 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Back",
+      "weight": 10,
+      "item": {
+        "id": "ci:megagreninja_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninja_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Helmet",
+      "weight": 10,
+      "item": {
+        "id": "ci:megagreninja_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninja_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Bow",
+      "weight": 11,
+      "item": {
+        "id": "ci:megagreninja_bow",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninja_bow 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Shield",
+      "weight": 11,
+      "item": {
+        "id": "ci:megagreninja_shield",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninja_shield 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Living Weapon",
+      "weight": 11,
+      "item": {
+        "id": "ci:megagreninja_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megagreninja_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Chesnaught Cosplay Back",
+      "weight": 12,
+      "item": {
+        "id": "ci:megachesnaught_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megachesnaught_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Chesnaught Cosplay Helmet",
+      "weight": 12,
+      "item": {
+        "id": "ci:megachesnaught_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megachesnaught_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Chesnaught Cosplay Living Weapon",
+      "weight": 13,
+      "item": {
+        "id": "ci:mega_chesnaught_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:mega_chesnaught_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Delphox Cosplay Back",
+      "weight": 8,
+      "item": {
+        "id": "ci:megadelphox_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphox_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Delphox Cosplay Helmet",
+      "weight": 8,
+      "item": {
+        "id": "ci:megadelphox_helmet",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphox_helmet 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Delphox Cosplay Weapon",
+      "weight": 9,
+      "item": {
+        "id": "ci:megadelphox_weapon",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadelphox_weapon 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Greninja Cosplay Armor Set",
+      "weight": 10,
+      "item": {
+        "id": "ci:megagreninja_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megagreninja_leggings 1",
+        "mailbox give item {player} ci:megagreninja_chestplate 1",
+        "mailbox give item {player} ci:megagreninja_boots 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Chesnaught Cosplay Armor Set",
+      "weight": 12,
+      "item": {
+        "id": "ci:megachesnaught_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megachesnaught_boots 1",
+        "mailbox give item {player} ci:megachesnaught_chestplate 1",
+        "mailbox give item {player} ci:megachesnaught_leggings 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Delphox Cosplay Armor Set",
+      "weight": 8,
+      "item": {
+        "id": "ci:megadelphox_chestplate",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadelphox_boots 1",
+        "mailbox give item {player} ci:megadelphox_chestplate 1",
+        "mailbox give item {player} ci:megadelphox_leggings 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Victreebel Back",
+      "weight": 85,
+      "item": {
+        "id": "ci:megavictreebel_back",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megavictreebel_back 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Malamar Plushie",
+      "weight": 85,
+      "item": {
+        "id": "ci:megamalamar_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megamalamar_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Raichu Y Funko",
+      "weight": 85,
+      "item": {
+        "id": "ci:raichuy_megayshiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:raichuy_megayshiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Shiny Mega Raichu X Funko",
+      "weight": 85,
+      "item": {
+        "id": "ci:raichu_megaxshiny_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:raichu_megaxshiny_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Malamar Funko",
+      "weight": 85,
+      "item": {
+        "id": "ci:malamar_mega_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:malamar_mega_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Drampa Magma Fountain",
+      "weight": 85,
+      "item": {
+        "id": "ci:megadrampa_fountain",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadrampa_fountain 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Malamar Meme Painting",
+      "weight": 85,
+      "item": {
+        "id": "ci:megamalamar_meme_painting",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megamalamar_meme_painting 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Starmie Meme Painting",
+      "weight": 85,
+      "item": {
+        "id": "ci:megastarmie_meme_painting",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megastarmie_meme_painting 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Dragonite Painting Shiny",
+      "weight": 85,
+      "item": {
+        "id": "ci:megadragonite_painting_shiny",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megadragonite_painting_shiny 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Hawlucha Graffiti",
+      "weight": 85,
+      "item": {
+        "id": "ci:megahawlucha_graffiti",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megahawlucha_graffiti 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Raichu X Plushie",
+      "weight": 115,
+      "item": {
+        "id": "ci:mega_raichu_x_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:mega_raichu_x_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Raichu Y Plushie",
+      "weight": 115,
+      "item": {
+        "id": "ci:mega_raichu_y_plushie",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:mega_raichu_y_plushie 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Raichu Y Funko",
+      "weight": 115,
+      "item": {
+        "id": "ci:raichu_megay_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:raichu_megay_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Raichu X Funko",
+      "weight": 115,
+      "item": {
+        "id": "ci:raichu_megax_funko",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:raichu_megax_funko 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Dragonite Painting",
+      "weight": 115,
+      "item": {
+        "id": "ci:megadragonite_painting",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["mailbox give item {player} ci:megadragonite_painting 1"]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Chesnaught's Knight Aegislash Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/aegislash\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Delphox Cosplay Alakazam Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/alakazam\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Cosplay Annihilape Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/annihilape\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Cosplay Blaziken Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/blaziken\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Cosplay Ceruledge Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/ceruledge\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Chesnaught Masquerade Skin Token",
+      "weight": 60,
+      "item": {
+        "id": "ci:ultrarare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/chesnaught\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Delphox Mega Masquerade Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/delphox\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Zygarde Cosplay Dudunsparce Skin Token",
+      "weight": 2,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/dudunsparce\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Feraligatr Cosplay Krookodile Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/feraligatr\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Malamar Cosplay Florges Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/florges\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Victreebel Cosplay Garbador Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/garbador\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Masquerade Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/greninja\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Masquerade Skin Token",
+      "weight": 2,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/hawlucha\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Cosplay Haxorus Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/haxorus\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Cosplay Incineroar Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/incineroar\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Cosplay Inteleon Skin Token",
+      "weight": 2,
+      "item": {
+        "id": "ci:mythical_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/inteleon\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Hawlucha Cosplay Machamp Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/machamp\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Raichu X Cosplay Pachirisu Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/pachirisu\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Raichu Y Cosplay Pachirisu Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/pachirisuy\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Chesnaught Cosplay Serperior Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/serperior\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Chesnaught Cosplay Slaking Skin Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/slaking\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Cosplay Sneasler Skin Line Token",
+      "weight": 115,
+      "item": {
+        "id": "ci:common_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/sneasler\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Victreebel Cosplay Snorlax Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/snorlax\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Froslass Cosplay Suicune Skin Token",
+      "weight": 60,
+      "item": {
+        "id": "ci:ultrarare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/suicune\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Greninja Cosplay Tapu Koko Skin Token",
+      "weight": 60,
+      "item": {
+        "id": "ci:ultrarare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/tapukoko\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Raichu Cosplay Toxtricity Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/toxtricity\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Froslass Cosplay Walking Wake Skin Token",
+      "weight": 4,
+      "item": {
+        "id": "ci:legendary_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/walkingwake\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "<gold>Mega Delphox Cosplay Zoroark Skin Token",
+      "weight": 85,
+      "item": {
+        "id": "ci:rare_skin_token",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": ["skin give {player} \"megamasquerade/zoroark\""]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Meganium Petal Trade Item",
+      "weight": 75,
+      "item": {
+        "id": "ci:megameganiumpetal_tradeitem",
+        "count": 1
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megameganiumpetal_tradeitem 1"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Meganium Petal Trade Item",
+      "weight": 80,
+      "item": {
+        "id": "ci:megameganiumpetal_tradeitem",
+        "count": 3
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megameganiumpetal_tradeitem 3"
+      ]
+    },
+    {
+      "rarity": "COMMON",
+      "name": "Mega Meganium Petal Trade Item",
+      "weight": 85,
+      "item": {
+        "id": "ci:megameganiumpetal_tradeitem",
+        "count": 6
+      },
+      "description": "",
+      "broadcast": true,
+      "commands": [
+        "mailbox give item {player} ci:megameganiumpetal_tradeitem 6"
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "slot": 10,
+      "description": "<rainbow>Mega Masquerade Trainer Card Border + Background + Badges",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 25,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate1",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.1 true"
+      ]
+    },
+    {
+      "slot": 11,
+      "description": "<rainbow>Mega Dragonite Funko + Tools + Mega Dragonite Skin Token",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 50,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate2",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.2 true"
+      ]
+    },
+    {
+      "slot": 12,
+      "description": "<rainbow>Complete Mega Dragonite Armor Set + Plushie + Painting",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 75,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate3",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.3 true"
+      ]
+    },
+    {
+      "slot": 13,
+      "description": "<rainbow>Floatte Fountain + Animated Trainer Border + Background + Animated Painting",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 100,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate4",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.4 true"
+      ]
+    },
+    {
+      "slot": 14,
+      "description": "<rainbow>Shiny Mega Dragonite Funko + Plushie + Mega Dragonite Victini Poncho Skin + Title",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 125,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate5",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.5 true"
+      ]
+    },
+    {
+      "slot": 15,
+      "description": "<rainbow>Complete Shiny Mega Dragonite Armor Set + Pikachu Poncho Skin + Shiny Tools + Floette Gold Fountain",
+      "item_base": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1012
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": false,
+      "milestone": 150,
+      "commands": [
+        "mailbox give commanditem {player} milestones/megamasquerade-crate6",
+        "lp user {player} permission set ci.milestone.megamasquerade-crate.6 true"
+      ]
+    },
+    {
+      "slot": 22,
+      "description": "<gold>For every 10 crates, receive a Mega Masquerade Crate and Mega Meganium trade item",
+      "item_base": {
+        "id": "islander:crate_key",
+        "components": {
+          "islander:crate_type": "megamasquerade_crate"
+        }
+      },
+      "item_reached": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1011
+        }
+      },
+      "repeatable": true,
+      "milestone": 10,
+      "commands": [
+        "mailbox give item {player} islander:crate_key[islander:crate_type=\"megamasquerade_crate\"]",
+        "mailbox give item {player} ci:megameganiumpetal_tradeitem 1"
+      ]
+    }
+  ],
+  "placeholders": [
+    {
+      "name": "<yellow>Previous Page",
+      "item": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1010
+        },
+        "count": 1
+      },
+      "slots": [45, 46],
+      "action": "PREVIOUS_PAGE"
+    },
+    {
+      "name": "<yellow>Next Page",
+      "item": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1010
+        },
+        "count": 1
+      },
+      "slots": [52, 53],
+      "action": "NEXT_PAGE"
+    },
+    {
+      "name": "<aqua>Milestones",
+      "item": {
+        "id": "minecraft:map",
+        "components": {
+          "minecraft:custom_model_data": 1010
+        },
+        "count": 1
+      },
+      "slots": [47, 48, 49, 50, 51],
+      "action": "MILESTONE"
+    }
+  ],
+  "animation": {
+    "delay": 70,
+    "length": 100,
+    "velocity": [0, 0.2, 0.1],
+    "rumbling_period": 10,
+    "offset": [0, 1, 0.6]
+  }
+}

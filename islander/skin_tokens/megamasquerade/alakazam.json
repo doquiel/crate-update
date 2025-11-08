@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeAlakazam",
+  "name": "Mega Delphox Cosplay Alakazam Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:alakazam"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

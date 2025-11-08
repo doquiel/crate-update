@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeBlaziken",
+  "name": "Mega Hawlucha Cosplay Blaziken Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:blaziken"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

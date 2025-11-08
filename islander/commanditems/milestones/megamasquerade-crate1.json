@@ -1,0 +1,20 @@
+{
+  "commands": [
+    "mailbox give item {player} trainercard:megamasquerade_background",
+    "mailbox give item {player} trainercard:megamasquerade_border",
+    "mailbox give item {player} trainercard:megamasquerade_badge_1",
+    "mailbox give item {player} trainercard:megamasquerade_badge_2",
+    "mailbox give item {player} trainercard:megamasquerade_badge_3",
+    "mailbox give item {player} trainercard:megamasquerade_badge_4"
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Mega Masquerade Background",
+    "<white>* <yellow>Mega Masquerade Border",
+    "<white>* <yellow>Mega Masquerade Badges"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+  "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 1st Milestone",
+  "consume": true
+}

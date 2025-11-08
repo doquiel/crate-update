@@ -1,0 +1,21 @@
+{
+  "skin_id": "megamasqueradeHawluchaRed",
+  "name": "Red Chroma Mega Masquerade Hawlucha",
+  "upgrade": true,
+  "precursor": "megamasquerade/hawlucha",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza-red"
+  ],
+  "whitelist": [
+    "cobblemon:hawlucha"
+  ],
+  "whitelist_aspects": [
+    "skin-megaza"
+  ],
+  "item_id": "ci:hawlucha_chroma_red_skintoken"
+}

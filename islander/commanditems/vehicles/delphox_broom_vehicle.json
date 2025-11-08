@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "vehicle give voyager:delphox_broom_vehicle {player}"
+  ],
+  "item_lore": [
+    "<yellow>Includes:",
+    "<white>* Delphox Broom Vehicle"
+  ],
+  "item_id": "ci:delphox_broom_vehicle_icon",
+  "item_display_name": "Mega Delphox Broom",
+  "consume": true
+}

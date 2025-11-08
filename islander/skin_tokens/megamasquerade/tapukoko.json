@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeTapukoko",
+  "name": "Mega Greninja Cosplay Tapu Koko Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:tapukoko"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:ultrarare_skin_token"
+}

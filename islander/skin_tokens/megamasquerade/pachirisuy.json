@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradePachirisu",
+  "name": "Mega Raichu Y Cosplay Pachirisu Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza-y"
+  ],
+  "whitelist": [
+    "cobblemon:pachirisu"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

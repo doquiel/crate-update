@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeToxtricity",
+  "name": "Mega Raichu Cosplay Toxtricity Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:toxtricity"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

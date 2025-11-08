@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeHaxorus",
+  "name": "Mega Hawlucha Cosplay Haxorus Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:haxorus"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

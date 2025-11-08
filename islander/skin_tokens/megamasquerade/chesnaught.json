@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeChesnaught",
+  "name": "Mega Chesnaught Masquerade Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:chesnaught"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:ultrarare_skin_token"
+}

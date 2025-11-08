@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeAegislash",
+  "name": "Mega Chesnaught's Knight Aegislash Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:aegislash"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

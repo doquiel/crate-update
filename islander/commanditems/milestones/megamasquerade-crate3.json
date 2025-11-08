@@ -1,0 +1,28 @@
+{
+  "commands": [
+    "mailbox give item {player} ci:megadragonite_boots",
+    "mailbox give item {player} ci:megadragonite_chestplate", 
+    "mailbox give item {player} ci:megadragonite_leggings",
+    "mailbox give item {player} ci:megadragonite_back",
+    "mailbox give item {player} ci:megadragonite_helmet",
+    "mailbox give item {player} ci:megadragonite_animated_plushie",
+    "mailbox give item {player} ci:megadragonite_animated_pose2_plushie",
+    "mailbox give item {player} ci:megadragonite_animated_pose3_plushie",
+    "mailbox give item {player} ci:megadragonite_milestone_poster"
+
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Complete Mega Masquerade Dragonite Armor Set",
+    "<white>* <yellow>Mega Masquerade Dragonite Helmet",
+    "<white>* <yellow>Mega Masquerade Dragonite Back",
+    "<white>* <yellow>Animated Mega Masquerade Dragonite Plushie",
+    "<white>* <yellow>Animated Mega Masquerade Dragonite Pose 2 Plushie",
+    "<white>* <yellow>Animated Mega Masquerade Dragonite Pose 3 Plushie",
+    "<white>* <yellow>Mega Masquerade Dragonite Milestone Poster"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+  "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 3rd Milestone",
+  "consume": true
+}

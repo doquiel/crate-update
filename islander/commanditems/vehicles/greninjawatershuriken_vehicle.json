@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "vehicle give voyager:greninjawatershuriken_vehicle {player}"
+  ],
+  "item_lore": [
+    "<yellow>Includes:",
+    "<white>* Delphox Broom Vehicle"
+  ],
+  "item_id": "ci:megagreninja_vehicle_icon",
+  "item_display_name": "Mega Greninja Water Shuriken Vehicle",
+  "consume": true
+}

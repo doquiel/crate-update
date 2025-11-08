@@ -1,0 +1,1298 @@
+{
+  "title": "<yellow>Mega Meganium Trade",
+  "size": 6,
+  "alias_commands": [
+  ],
+  "open_actions": {
+    "playsound": {
+      "type": "PLAYSOUND",
+      "sound": "cobblemon:pc.on"
+    }
+  },
+  "close_actions": {
+    "playsound": {
+      "type": "PLAYSOUND",
+      "sound": "cobblemon:pc.off"
+    }
+  },
+  "items": {
+  "megameganium_helmet": {
+    "item": "ci:megameganium_helmet",
+    "slots": [
+      0
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Helmet",
+    "lore": [
+      "<green>Click here to trade 8 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "8",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "8",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_helmet",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_helmet 1",
+                "lp user %player% permission set megameganium.item.megameganium_helmet true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 8 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_helmet",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_back": {
+    "item": "ci:megameganium_back",
+    "slots": [
+      1
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Back",
+    "lore": [
+      "<green>Click here to trade 4 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "4",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "4",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_back",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_back 1",
+                "lp user %player% permission set megameganium.item.megameganium_back true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 4 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_back",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_boots": {
+    "item": "ci:megameganium_boots",
+    "slots": [
+      2
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Boots",
+    "lore": [
+      "<green>Click here to trade 4 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "4",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "4",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_boots",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_boots 1",
+                "lp user %player% permission set megameganium.item.megameganium_boots true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 4 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_boots",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_chestplate": {
+    "item": "ci:megameganium_chestplate",
+    "slots": [
+      3
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Chestplate",
+    "lore": [
+      "<green>Click here to trade 4 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "4",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "4",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_chestplate",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_chestplate 1",
+                "lp user %player% permission set megameganium.item.megameganium_chestplate true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 4 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_chestplate",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_leggings": {
+    "item": "ci:megameganium_leggings",
+    "slots": [
+      4
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Leggings",
+    "lore": [
+      "<green>Click here to trade 4 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "4",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "4",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_leggings",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_leggings 1",
+                "lp user %player% permission set megameganium.item.megameganium_leggings true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 4 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_leggings",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_axe": {
+    "item": "ci:megameganium_axe",
+    "slots": [
+      5
+    ],
+    "name": "<gold><b>Mega Meganium Axe",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_axe",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_axe 1",
+                "lp user %player% permission set megameganium.item.megameganium_axe true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_axe",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_bow": {
+    "item": "ci:megameganium_bow",
+    "slots": [
+      6
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Bow",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_bow",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_bow 1",
+                "lp user %player% permission set megameganium.item.megameganium_bow true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_bow",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_fishing_rod": {
+    "item": "ci:megameganium_fishing_rod",
+    "slots": [
+      7
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Fishing Rod",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_fishing_rod",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_fishing_rod 1",
+                "lp user %player% permission set megameganium.item.megameganium_fishing_rod true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_fishing_rod",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_hoe": {
+    "item": "ci:megameganium_hoe",
+    "slots": [
+      8
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Hoe",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_hoe",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_hoe 1",
+                "lp user %player% permission set megameganium.item.megameganium_hoe true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_hoe",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_pickaxe": {
+    "item": "ci:megameganium_pickaxe",
+    "slots": [
+      9
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Pickaxe",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_pickaxe",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_pickaxe 1",
+                "lp user %player% permission set megameganium.item.megameganium_pickaxe true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_pickaxe",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_shield": {
+    "item": "ci:megameganium_shield",
+    "slots": [
+      10
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Shield",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_shield",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_shield 1",
+                "lp user %player% permission set megameganium.item.megameganium_shield true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_shield",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_shovel": {
+    "item": "ci:megameganium_shovel",
+    "slots": [
+      11
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Shovel",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_shovel",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_shovel 1",
+                "lp user %player% permission set megameganium.item.megameganium_shovel true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_shovel",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_sword": {
+    "item": "ci:megameganium_sword",
+    "slots": [
+      12
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Sword",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_sword",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_sword 1",
+                "lp user %player% permission set megameganium.item.megameganium_sword true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_sword",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "megameganium_mace": {
+    "item": "ci:megameganium_mace",
+    "slots": [
+      13
+    ],
+    "name": "<gold><b>Mega Meganium Cosplay Mace",
+    "lore": [
+      "<green>Click here to trade 3 Mega Meganium Trade",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:megameganiumpetal_tradeitem",
+        "amount": "3",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:megameganiumpetal_tradeitem",
+              "amount": "3",
+              "strict": true,
+              "comparison": ">="
+            },
+            "has_title": {
+              "type": "PERMISSION",
+              "permission": "megameganium.item.megameganium_mace",
+              "comparison": "!="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_title": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                "give %player% ci:megameganium_mace 1",
+                "lp user %player% permission set megameganium.item.megameganium_mace true"
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 3 Mega Meganium Trade Trade Items!"
+              ]
+            },
+            "already_owned_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You already own the item"
+              ],
+              "requirements": {
+                "requirements": {
+                  "has_title_check": {
+                    "type": "PERMISSION",
+                    "permission": "megameganium.item.megameganium_mace",
+                    "comparison": "=="
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+
+    "mega_meganium_skin": {
+      "item": "cobblemon:pokemon_model",
+      "slots": [14],
+      "name": "<green><b>Meganium Mega Masquerade Skin",
+      "lore": [
+      "<green>Click here to trade 10 Mega Meganium",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+        "",
+        "<yellow>[Click to trade]"
+      ],
+      "nbt": {
+        "cobblemon:pokemon_item": {
+          "species": "cobblemon:meganium",
+          "aspects": ["skin-megaza"]
+        }
+      },
+      "click_actions": {
+        "trade": {
+          "type": "TAKE_ITEM",
+          "click": "ANY",
+          "item": "ci:megameganiumpetal_tradeitem",
+          "amount": "10",
+          "strict": true,
+          "requirements": {
+            "requirements": {
+              "check": {
+                "type": "ITEM",
+                "item": "ci:megameganiumpetal_tradeitem",
+                "amount": "10",
+                "strict": true,
+                "comparison": ">="
+              },
+              "has_title": {
+                "type": "PERMISSION",
+                "permission": "megameganium.item.mega_meganium_skin",
+                "comparison": "!="
+              }
+            },
+            "success_actions": {
+              "message": {
+                "type": "MESSAGE",
+                "message": ["<green>Success! You received the item"]
+              },
+              "give_title": {
+                "type": "COMMAND_CONSOLE",
+                "commands": [
+                  "skin give %player% 'megamasquerade/meganium'",
+                  "lp user %player% permission set megameganium.item.mega_meganium_skin true"
+                ]
+              },
+              "refresh": {
+                "type": "REFRESH_GUI"
+              }
+            },
+            "deny_actions": {
+              "no_item_message": {
+                "type": "MESSAGE",
+                "message": ["<red>You need 10 Mega Meganium Trade Trade Items!"]
+              },
+              "already_owned_message": {
+                "type": "MESSAGE",
+                "message": ["<red>You already own the item"],
+                "requirements": {
+                  "requirements": {
+                    "has_title_check": {
+                      "type": "PERMISSION",
+                      "permission": "megameganium.item.mega_meganium_skin",
+                      "comparison": "=="
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "poncho_pikachu_skin": {
+      "item": "cobblemon:pokemon_model",
+      "slots": [15],
+      "name": "<green><b>Poncho Pikachu Skin",
+      "lore": [
+      "<green>Click here to trade 10 Mega Meganium",
+      "<green>Trade Items for this Item",
+      "<red>Limited to 1 trade per player",
+        "",
+        "<yellow>[Click to trade]"
+      ],
+      "nbt": {
+        "cobblemon:pokemon_item": {
+          "species": "cobblemon:pikachu",
+          "aspects": ["skin-pikaponcho-megameganium"]
+        }
+      },
+      "click_actions": {
+        "trade": {
+          "type": "TAKE_ITEM",
+          "click": "ANY",
+          "item": "ci:megameganiumpetal_tradeitem",
+          "amount": "10",
+          "strict": true,
+          "requirements": {
+            "requirements": {
+              "check": {
+                "type": "ITEM",
+                "item": "ci:megameganiumpetal_tradeitem",
+                "amount": "10",
+                "strict": true,
+                "comparison": ">="
+              },
+              "has_title": {
+                "type": "PERMISSION",
+                "permission": "megameganium.item.mega_pikachu_skin",
+                "comparison": "!="
+              }
+            },
+            "success_actions": {
+              "message": {
+                "type": "MESSAGE",
+                "message": ["<green>Success! You received the item"]
+              },
+              "give_title": {
+                "type": "COMMAND_CONSOLE",
+                "commands": [
+                  "skin give %player% 'megamasquerade/pikachuponcho'",
+                  "lp user %player% permission set megameganium.item.mega_pikachu_skin true"
+                ]
+              },
+              "refresh": {
+                "type": "REFRESH_GUI"
+              }
+            },
+            "deny_actions": {
+              "no_item_message": {
+                "type": "MESSAGE",
+                "message": ["<red>You need 10 Mega Meganium Trade Trade Items!"]
+              },
+              "already_owned_message": {
+                "type": "MESSAGE",
+                "message": ["<red>You already own the item"],
+                "requirements": {
+                  "requirements": {
+                    "has_title_check": {
+                      "type": "PERMISSION",
+                      "permission": "megameganium.item.mega_pikachu_skin",
+                      "comparison": "=="
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+}
+}

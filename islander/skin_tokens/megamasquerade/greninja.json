@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeGreninja",
+  "name": "Mega Greninja Masquerade Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:greninja"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:legendary_skin_token"
+}

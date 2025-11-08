@@ -1,0 +1,46 @@
+{
+  "id": "voyager:delphox_broom_vehicle",
+  "model": "delphox_broom_vehicle",
+  "type": "plane",
+  "title": "Mega Delphox Broom",
+  "description": "<gray>Mega Delphox Broom\n1 seats",
+  "item": {
+    "id": "ci:delphox_broom_vehicle_icon",
+    "count": 1
+  },
+  "properties": {
+    "step_height": 1.0,
+    "can_pickup_entities": false,
+    "turning": {
+      "turn_speed": 1.0,
+      "stability": 1.0
+    },
+    "movement": {
+      "speed": 1.0,
+      "acceleration": 0.5,
+      "deceleration": 0.4,
+      "can_float": false,
+      "can_submerge": false,
+      "can_fly": true,
+      "flight": {
+        "ascent_rate": 1.0,
+        "descent_rate": 0.5,
+        "max_altitude": 400.0
+      }
+    },
+    "seats": [
+      {
+        "type": "driver",
+        "offset": {
+          "x": 0.0,
+          "y": 0.93,
+          "z": -0.2
+        }
+      }
+    ],
+    "dimensions": {
+      "width": 2.0,
+      "height": 2.0
+    }
+  }
+}

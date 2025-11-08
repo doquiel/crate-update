@@ -1,0 +1,18 @@
+{
+  "skin_id": "megamasqueradeSneasler",
+  "name": "Mega Greninja Cosplay Sneasler Skin Line Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:sneasler",
+    "cobblemon:weavile"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

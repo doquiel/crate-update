@@ -1,0 +1,252 @@
+{
+  "title": "<yellow>Mega Hawlucha",
+  "size": 6,
+  "alias_commands": [
+  ],
+  "open_actions": {
+    "playsound": {
+      "type": "PLAYSOUND",
+      "sound": "cobblemon:pc.on"
+    }
+  },
+  "close_actions": {
+    "playsound": {
+      "type": "PLAYSOUND",
+      "sound": "cobblemon:pc.off"
+    }
+  },
+  "items": {
+  "hawlucha_chroma_red_skintoken": {
+    "item": "ci:hawlucha_chroma_red_skintoken",
+    "slots": [
+      0
+    ],
+    "name": "<gold><b>Red Chroma Mega Masquerade Hawlucha",
+    "lore": [
+      "<green>Click here to trade 1 Hawlucha Chroma",
+      "<green>Trade Items for this Item",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:hawlucha_chroma_tradeitem",
+        "amount": "1",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:hawlucha_chroma_tradeitem",
+              "amount": "1",
+              "strict": true,
+              "comparison": ">="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_item": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                           "skin give %player% \"megamasquerade/hawluchared\""
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 1 Hawlucha Chroma Trade Items!"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "hawlucha_chroma_purple_skintoken": {
+    "item": "ci:hawlucha_chroma_purple_skintoken",
+    "slots": [
+      1
+    ],
+    "name": "<gold><b>Purple Chroma Mega Masquerade Hawlucha",
+    "lore": [
+      "<green>Click here to trade 1 Hawlucha Chroma",
+      "<green>Trade Items for this Item",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:hawlucha_chroma_tradeitem",
+        "amount": "1",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:hawlucha_chroma_tradeitem",
+              "amount": "1",
+              "strict": true,
+              "comparison": ">="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_item": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                                  "skin give %player% \"megamasquerade/hawluchapurple\""
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 1 Hawlucha Chroma Trade Items!"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "hawlucha_chroma_gold_skintoken": {
+    "item": "ci:hawlucha_chroma_gold_skintoken",
+    "slots": [
+      2
+    ],
+    "name": "<gold><b>Gold Chroma Mega Masquerade Hawlucha",
+    "lore": [
+      "<green>Click here to trade 1 Hawlucha Chroma",
+      "<green>Trade Items for this Item",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:hawlucha_chroma_tradeitem",
+        "amount": "1",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:hawlucha_chroma_tradeitem",
+              "amount": "1",
+              "strict": true,
+              "comparison": ">="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_item": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                        "skin give %player% \"megamasquerade/hawluchagold\""
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 1 Hawlucha Chroma Trade Items!"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "hawlucha_chroma_white_skintoken": {
+    "item": "ci:hawlucha_chroma_white_skintoken",
+    "slots": [
+      3
+    ],
+    "name": "<gold><b>White Chroma Mega Masquerade Hawlucha",
+    "lore": [
+      "<green>Click here to trade 1 Hawlucha Chroma",
+      "<green>Trade Items for this Item",
+      "",
+      "<yellow>[Click to trade]"
+    ],
+    "click_actions": {
+      "trade": {
+        "type": "TAKE_ITEM",
+        "click": "ANY",
+        "item": "ci:hawlucha_chroma_tradeitem",
+        "amount": "1",
+        "strict": true,
+        "requirements": {
+          "requirements": {
+            "check": {
+              "type": "ITEM",
+              "item": "ci:hawlucha_chroma_tradeitem",
+              "amount": "1",
+              "strict": true,
+              "comparison": ">="
+            }
+          },
+          "success_actions": {
+            "message": {
+              "type": "MESSAGE",
+              "message": [
+                "<green>Success! You received the item"
+              ]
+            },
+            "give_item": {
+              "type": "COMMAND_CONSOLE",
+              "commands": [
+                   "skin give %player% \"megamasquerade/hawluchawhite\""
+              ]
+            },
+            "refresh": {
+              "type": "REFRESH_GUI"
+            }
+          },
+          "deny_actions": {
+            "no_item_message": {
+              "type": "MESSAGE",
+              "message": [
+                "<red>You need 1 Hawlucha Chroma Trade Items!"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
+}

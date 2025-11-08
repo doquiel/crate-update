@@ -1,0 +1,12 @@
+{
+  "commands": [
+    "vehicle give voyager:delphoxshiny_broom_vehicle {player}"
+  ],
+  "item_lore": [
+    "<yellow>Includes:",
+    "<white>* Shiny Delphox Broom Vehicle"
+  ],
+  "item_id": "ci:delphoxshiny_broom_vehicle",
+  "item_display_name": "Shiny Mega Delphox Broom",
+  "consume": true
+}

@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeDragonite",
+  "name": "Mega Masquerade Dragonite Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:dragonite"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:mythical_skin_token"
+}

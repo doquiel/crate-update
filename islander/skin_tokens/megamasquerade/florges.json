@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeFlorges",
+  "name": "Mega Malamar Cosplay Florges Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:florges"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:legendary_skin_token"
+}

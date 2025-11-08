@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradePikachuponchoDragonite",
+  "name": "Mega Dragonite Pikachu Poncho Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=pikaponcho-megadragonite"
+  ],
+  "whitelist": [
+    "cobblemon:pikachu"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:mythical_skin_token"
+}

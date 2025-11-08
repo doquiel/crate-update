@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeMachamp",
+  "name": "Mega Hawlucha Cosplay Machamp Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:machamp"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

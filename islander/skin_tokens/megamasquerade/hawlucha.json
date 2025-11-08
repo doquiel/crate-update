@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeHawlucha",
+  "name": "Mega Hawlucha Masquerade Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:hawlucha"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:mythical_skin_token"
+}

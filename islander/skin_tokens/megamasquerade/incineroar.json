@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeIncineroar",
+  "name": "Mega Hawlucha Cosplay Incineroar Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:incineroar"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

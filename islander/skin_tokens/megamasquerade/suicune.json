@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeSuicune",
+  "name": "Mega Froslass Cosplay Suicune Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:suicune"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:ultrarare_skin_token"
+}

@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeFeraligatr",
+  "name": "Mega Feraligatr Cosplay Krookodile Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:feraligatr"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

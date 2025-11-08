@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeAnnihilape",
+  "name": "Mega Hawlucha Cosplay Annihilape Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:annihilape"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

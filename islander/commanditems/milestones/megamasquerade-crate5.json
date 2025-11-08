@@ -1,0 +1,24 @@
+{
+  "commands": [
+    "mailbox give item {player} ci:dragonite_megashiny_funko",
+    "mailbox give item {player} ci:megadragoniteshiny_animated_plushie",
+    "mailbox give item {player} ci:megadragoniteshiny_animated_pose2_plushie",
+    "mailbox give item {player} ci:megadragoniteshiny_animated_pose3_plushie",
+    "trainercard givetitle trainercard:megaawesome {player}",
+    "skin give {player} \"megamasquerade/victini\""
+
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Mega Masquerade Shiny Dragonite Funko",
+    "<white>* <yellow>Animated Mega Masquerade Shiny Dragonite Plushie",
+    "<white>* <yellow>Animated Mega Masquerade Shiny Dragonite Pose 2 Plushie",
+    "<white>* <yellow>Animated Mega Masquerade Shiny Dragonite Pose 3 Plushie",
+    "<white>* <yellow>Mega Awesome Title",
+    "<white>* <yellow>Mega Masquerade Victini Skin Token"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+   "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 5th Milestone",
+  "consume": true
+}

@@ -1,0 +1,25 @@
+{
+  "commands": [
+    "mailbox give item {player} ci:dragonite_mega_funko",
+    "mailbox give item {player} ci:megadragonite_axe",
+    "mailbox give item {player} ci:megadragonite_hoe",
+    "mailbox give item {player} ci:megadragonite_pickaxe",
+    "mailbox give item {player} ci:megadragonite_shovel",
+    "mailbox give item {player} ci:megadragonite_sword",
+    "skin give {player} \"megamasquerade/dragonite\""
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Mega Masquerade Dragonite Funko",
+    "<white>* <yellow>Mega Masquerade Dragonite Axe",
+    "<white>* <yellow>Mega Masquerade Dragonite Hoe",
+    "<white>* <yellow>Mega Masquerade Dragonite Pickaxe",
+    "<white>* <yellow>Mega Masquerade Dragonite Shovel",
+    "<white>* <yellow>Mega Masquerade Dragonite Sword",
+    "<white>* <yellow>Mega Masquerade Dragonite Skin Token"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+  "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 2nd Milestone",
+  "consume": true
+}

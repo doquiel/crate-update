@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradePikachuponcho",
+  "name": "Mega Meganium Pikachu Poncho Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=pikaponcho-megameganium"
+  ],
+  "whitelist": [
+    "cobblemon:pikachu"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:ultrarare_skin_token"
+}

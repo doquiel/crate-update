@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeDelphox",
+  "name": "Delphox Mega Masquerade Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:delphox"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:legendary_skin_token"
+}

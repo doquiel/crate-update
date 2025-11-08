@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeZoroark",
+  "name": "Mega Delphox Cosplay Zoroark Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:zoroark"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

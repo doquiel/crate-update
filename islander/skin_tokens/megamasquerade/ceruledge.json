@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeCeruledge",
+  "name": "Mega Greninja Cosplay Ceruledge Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:ceruledge"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:rare_skin_token"
+}

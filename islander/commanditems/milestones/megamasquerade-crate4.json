@@ -1,0 +1,19 @@
+{
+  "commands": [
+    "mailbox give item {player} ci:megafloette_fountain",
+    "mailbox give item {player} ci:megadragonite_milestone_poster_animated",
+    "mailbox give item {player} trainercard:megamasquerade_animated_background",
+    "mailbox give item {player} trainercard:megamasquerade_animated_border"
+  ],
+  "item_lore": [
+    "<aqua> Includes",
+    "<white>* <yellow>Floette Fountain",
+    "<white>* <yellow>Animated Mega Masquerade Dragonite Milestone Poster",
+    "<white>* <yellow>Animated Mega Masquerade Background",
+    "<white>* <yellow>Animated Mega Masquerade Border"
+  ],
+  "item_id": "cobblemon:star_sweet",
+  "deny_permission": "",
+  "item_display_name": "<gradient:#00FFFF:#8A2BE2:#FF00FF:#FFD700><b>Mega Masquerade Crate<reset> 4th Milestone",
+  "consume": true
+}

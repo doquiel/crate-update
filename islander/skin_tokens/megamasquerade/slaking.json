@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeSlaking",
+  "name": "Mega Chesnaught Cosplay Slaking Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:slaking"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:common_skin_token"
+}

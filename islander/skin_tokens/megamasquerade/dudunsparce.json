@@ -1,0 +1,17 @@
+{
+  "skin_id": "megamasqueradeDundunsparce",
+  "name": "Mega Zygarde Cosplay Dudunsparce Skin Token",
+  "lore_lines": [
+    "",
+    "Obtained from:",
+    "- Mega Masquerade Crate"
+  ],
+  "aspects": [
+    "skin=megaza"
+  ],
+  "whitelist": [
+    "cobblemon:dudunsparce"
+  ],
+  "whitelist_aspects": [],
+  "item_id": "ci:mythical_skin_token"
+}
